@@ -21,15 +21,6 @@ read_only = "  "
 "Music" = "  "
 "Pictures" = "  "
 
-[kubernetes]
-symbol = "⎈ "
-disabled = true
-
-[docker_context]
-symbol = " "
-style = "bg:fifth fg:white"
-format = '[$symbol $context ]($style)'
-
 [c]
 symbol = " "
 version_format = "${raw}"
@@ -72,3 +63,21 @@ symbol = " "
 version_format = "${raw}"
 style = "bg:fourth fg:white"
 format = '[$symbol($version) ]($style)'
+
+[docker_context]
+symbol = " "
+style = "bg:fifth fg:white"
+format = '[$symbol $context ]($style)'
+
+[kubernetes]
+symbol = "⎈ "
+
+[gcloud]
+symbol = "󱇶 "
+
+[aws]
+symbol = "󱇶 "
+
+[azure]
+symbol = "󱇶 "
+disabled = false
